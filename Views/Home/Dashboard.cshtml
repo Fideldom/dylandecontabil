@@ -1,261 +1,39 @@
 @{
-    var empresa = (string)(ViewBag.Empresa ?? "DYLANDE — Prestação de Serviços e Comércio");
+    var empresa = (string)(ViewBag.Empresa ?? "Nenhuma empresa seleccionada");
 }
-<div class="page-head">
- <div>
-  <span class="eyebrow">
-   VISÃO GERAL · EXERCÍCIO 2026
-  </span>
-  <h1>
-   Visão geral
-  </h1>
-  <p>
-   Posição contabilística e actividade recente da empresa.
-  </p>
- </div>
- <div class="page-actions">
-  <a class="btn btn-secondary" href="#" onclick="printReport('Relatório de gestão');return false;">
-   Imprimir
-  </a>
-  <a asp-action="Module" asp-controller="Home" asp-route-empresa="@empresa" asp-route-id="Lançamentos" class="btn btn-primary">
-   Novo lançamento
-   <span>
-    <i class="bi bi-plus-lg"></i>
-   </span>
-  </a>
- </div>
+<div class="page-head dashboard-head">
+    <div>
+        <span class="eyebrow">ESPAÇO DE TRABALHO</span>
+        <h1>Bem-vindo.</h1>
+        <p>A sua área contabilística está pronta para começar.</p>
+    </div>
+    <div class="page-actions">
+        <a asp-action="Module" asp-controller="Home" asp-route-empresa="@empresa" asp-route-id="Lançamentos" class="btn btn-primary">
+            <i class="bi bi-plus-lg"></i> Novo lançamento
+        </a>
+    </div>
 </div>
-<div class="notice">
- <span>
-  i
- </span>
- <div>
-  <b>
-   Ambiente de demonstração.
-  </b>
-  Os valores apresentados são dados de exemplo para validar o fluxo visual. A ligação a base de dados, permissões e regras contabilísticas será feita no backend.
- </div>
-</div>
-<div class="grid grid-4">
- <article class="card stat-card">
-  <span class="stat-icon">
-   <i class="bi bi-list"></i>
-  </span>
-  <div>
-   <small>
-    Contas no plano
-   </small>
-   <strong>
-    128
-   </strong>
-   <span>
-    121 activas
-   </span>
-  </div>
- </article>
- <article class="card stat-card">
-  <span class="stat-icon">
-   <i class="bi bi-plus-lg"></i>
-  </span>
-  <div>
-   <small>
-    Lançamentos do mês
-   </small>
-   <strong>
-    284
-   </strong>
-   <span>
-    +18,4% face ao mês anterior
-   </span>
-  </div>
- </article>
- <article class="card stat-card">
-  <span class="stat-icon">
-   <i class="bi bi-book"></i>
-  </span>
-  <div>
-   <small>
-    Total de débitos
-   </small>
-   <strong>
-    18,42 M
-   </strong>
-   <span>
-    AOA · Novembro
-   </span>
-  </div>
- </article>
- <article class="card stat-card">
-  <span class="stat-icon">
-   <i class="bi bi-table"></i>
-  </span>
-  <div>
-   <small>
-    Total de créditos
-   </small>
-   <strong>
-    18,42 M
-   </strong>
-   <span>
-    AOA · Novembro
-   </span>
-  </div>
- </article>
-</div>
-<div class="grid grid-2 section-gap">
- <section class="panel">
-  <div class="panel-head">
-   <div>
-    <h2>
-     Actividade contabilística recente
-    </h2>
+
+<section class="panel dashboard-empty">
+    <div class="dashboard-empty-icon">
+        <i class="bi bi-folder2-open"></i>
+    </div>
+    <h2>Sem movimentos registados</h2>
     <p>
-     Últimos lançamentos registados no exercício.
+        Não existem dados contabilísticos nesta empresa. Comece por configurar
+        o exercício e o plano de contas ou registe o primeiro lançamento.
     </p>
-   </div>
-   <a asp-action="Module" asp-controller="Home" asp-route-empresa="@empresa" asp-route-id="Diário Geral" class="btn btn-secondary btn-small">
-    Ver diário
-   </a>
-  </div>
-  <div class="table-wrap">
-   <table class="data-table">
-    <thead>
-     <tr>
-      <th>
-       N.º
-      </th>
-      <th>
-       DATA
-      </th>
-      <th>
-       HISTÓRICO
-      </th>
-      <th class="amount">
-       VALOR
-      </th>
-      <th>
-       ESTADO
-      </th>
-     </tr>
-    </thead>
-    <tbody>
-     <tr>
-      <td>
-       <b>
-        000284
-       </b>
-      </td>
-      <td>
-       05/11/2026
-      </td>
-      <td>
-       Pagamento a fornecedor
-      </td>
-      <td class="amount">
-       425.000,00
-      </td>
-      <td>
-       <span class="badge badge-success">
-        <i class="dot">
-        </i>
-        Contabilizado
-       </span>
-      </td>
-     </tr>
-     <tr>
-      <td>
-       <b>
-        000283
-       </b>
-      </td>
-      <td>
-       05/11/2026
-      </td>
-      <td>
-       Recebimento de cliente
-      </td>
-      <td class="amount">
-       680.000,00
-      </td>
-      <td>
-       <span class="badge badge-success">
-        <i class="dot">
-        </i>
-        Aprovado
-       </span>
-      </td>
-     </tr>
-     <tr>
-      <td>
-       <b>
-        000282
-       </b>
-      </td>
-      <td>
-       04/11/2026
-      </td>
-      <td>
-       Compra de mercadorias
-      </td>
-      <td class="amount">
-       1.240.000,00
-      </td>
-      <td>
-       <span class="badge badge-warning">
-        <i class="dot">
-        </i>
-        Pendente
-       </span>
-      </td>
-     </tr>
-    </tbody>
-   </table>
-  </div>
- </section>
- <section class="panel">
-  <div class="panel-head">
-   <div>
-    <h2>
-     Conferência do exercício
-    </h2>
-    <p>
-     Indicadores de controlo contabilístico.
-    </p>
-   </div>
-  </div>
-  <div class="kpi-strip kpi-stack kpi-stack-padded">
-   <div class="kpi-item kpi-item-first">
-    <small>
-     Diferença de balancete
-    </small>
-    <strong>
-     0,00 AOA
-    </strong>
-   </div>
-   <div class="kpi-item kpi-item-middle">
-    <small>
-     Contas com saldo devedor
-    </small>
-    <strong>
-     74
-    </strong>
-   </div>
-   <div class="kpi-item kpi-item-last">
-    <small>
-     Contas com saldo credor
-    </small>
-    <strong>
-     51
-    </strong>
-   </div>
-  </div>
- </section>
-</div>
+    <div class="dashboard-empty-actions">
+        <a asp-action="Module" asp-controller="Home" asp-route-empresa="@empresa" asp-route-id="Plano de Contas" class="btn btn-secondary">
+            <i class="bi bi-list-columns"></i> Plano de Contas
+        </a>
+        <a asp-action="Module" asp-controller="Home" asp-route-empresa="@empresa" asp-route-id="Lançamentos" class="btn btn-primary">
+            <i class="bi bi-journal-plus"></i> Primeiro lançamento
+        </a>
+    </div>
+</section>
+
 <div class="page-footer">
- <span>
-  DYLANDE Contabil · Ambiente demonstrativo
- </span>
- <span>
-  Exercício 2026 · AOA
- </span>
+    <span>DYLANDE Contabil</span>
+    <span>Área de trabalho vazia</span>
 </div>

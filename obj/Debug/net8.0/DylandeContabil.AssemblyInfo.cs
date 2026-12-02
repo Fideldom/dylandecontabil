@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DylandeContabil")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1c95ba84aa832874cc10643f6b2286aa7e9eb1c9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e93ff0ef56d5fbeeb5bdc9379f45a5b2385ed893")]
 [assembly: System.Reflection.AssemblyProductAttribute("DylandeContabil")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DylandeContabil")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -17,12 +17,14 @@ public class HomeController : Controller
         ["Definições"] = "Definicoes"
     };
 
+    public IActionResult Institucional() => View();
+
     public IActionResult Login() => View();
 
     [HttpGet]
     public IActionResult Dashboard(string? empresa = null)
     {
-        ViewBag.Empresa = empresa ?? "DYLANDE — Prestação de Serviços e Comércio";
+        ViewBag.Empresa = empresa ?? "Nenhuma empresa seleccionada";
         ViewBag.Module = "Visão geral";
         return View();
     }
@@ -30,7 +32,7 @@ public class HomeController : Controller
     [HttpGet]
     public IActionResult Module(string? id, string? empresa = null)
     {
-        ViewBag.Empresa = empresa ?? "DYLANDE — Prestação de Serviços e Comércio";
+        ViewBag.Empresa = empresa ?? "Nenhuma empresa seleccionada";
         ViewBag.Module = id ?? "Visão geral";
 
         if (id is not null && Modules.TryGetValue(id, out var view))

@@ -1,0 +1,114 @@
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DYLANDE Contabil | Contabilidade empresarial</title>
+    <meta name="description" content="DYLANDE Contabil — gestão contabilística empresarial com controlo, rigor e simplicidade." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="~/css/institucional.css" />
+</head>
+<body class="institutional-page">
+<header class="public-header">
+    <div class="public-container header-inner">
+        <a class="public-brand" asp-action="Institucional" asp-controller="Home" aria-label="DYLANDE Contabil">
+            <img class="public-brand-logo" src="~/images/dylande-logo.png" alt="DYLANDE" />
+            <span><strong>dylande</strong><small>.contabil</small></span>
+        </a>
+
+        <nav class="public-nav" id="publicNav" aria-label="Navegação principal">
+            <a href="#empresa">A empresa</a>
+            <a href="#solucao">A solução</a>
+            <a href="#modulos">Contabilidade</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+        <div class="header-actions">
+            <a class="header-login" asp-action="Login" asp-controller="Home">Entrar</a>
+            <a class="public-button public-button-dark" asp-action="Login" asp-controller="Home">Aceder à plataforma <i class="bi bi-arrow-right"></i></a>
+            <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menu"><i class="bi bi-list"></i></button>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="hero-section" id="empresa">
+        <div class="public-container hero-inner">
+            <div class="hero-copy">
+                <span class="eyebrow"><i class="bi bi-building"></i> CONTABILIDADE EMPRESARIAL</span>
+                <h1>Contabilidade com rigor. <span>Gestão com clareza.</span></h1>
+                <p>O DYLANDE Contabil reúne a operação contabilística num único espaço, com processos claros, informação organizada e controlo sobre cada movimento.</p>
+                <div class="hero-actions">
+                    <a class="public-button public-button-primary" asp-action="Login" asp-controller="Home">Entrar na plataforma <i class="bi bi-arrow-right"></i></a>
+                    <a class="text-link" href="#solucao">Conhecer a solução <i class="bi bi-arrow-down"></i></a>
+                </div>
+                <div class="hero-note"><i class="bi bi-shield-check"></i><span>Desenhado para o trabalho contabilístico profissional em Angola.</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="intro-section" id="solucao">
+        <div class="public-container two-column">
+            <div>
+                <span class="section-label">A solução</span>
+                <h2>Menos trabalho repetitivo. Mais controlo.</h2>
+            </div>
+            <div class="section-copy">
+                <p>O trabalho contabilístico precisa de organização, não de mais complexidade. O DYLANDE foi pensado para substituir processos dispersos por um fluxo único, consistente e fácil de acompanhar.</p>
+                <p>Do lançamento à demonstração financeira, cada etapa deve deixar informação útil para quem regista, confere, aprova e analisa.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="modules-section" id="modulos">
+        <div class="public-container">
+            <div class="section-heading">
+                <div><span class="section-label">Contabilidade</span><h2>O essencial, no lugar certo.</h2></div>
+                <p>Uma estrutura directa para as tarefas que fazem parte do dia a dia de um contabilista.</p>
+            </div>
+
+            <div class="module-list">
+                <a asp-action="Login" asp-controller="Home" class="module-row"><span class="module-number">01</span><span class="module-icon"><i class="bi bi-list-columns"></i></span><span class="module-content"><strong>Plano de Contas</strong><small>Contas, classes, natureza e estrutura contabilística.</small></span><i class="bi bi-arrow-up-right module-arrow"></i></a>
+                <a asp-action="Login" asp-controller="Home" class="module-row"><span class="module-number">02</span><span class="module-icon"><i class="bi bi-journal-plus"></i></span><span class="module-content"><strong>Lançamentos</strong><small>Registo, conferência, aprovação e documentação dos movimentos.</small></span><i class="bi bi-arrow-up-right module-arrow"></i></a>
+                <a asp-action="Login" asp-controller="Home" class="module-row"><span class="module-number">03</span><span class="module-icon"><i class="bi bi-book"></i></span><span class="module-content"><strong>Diário, Razão e Balancetes</strong><small>Consulta dos movimentos e saldos com uma visão coerente.</small></span><i class="bi bi-arrow-up-right module-arrow"></i></a>
+                <a asp-action="Login" asp-controller="Home" class="module-row"><span class="module-number">04</span><span class="module-icon"><i class="bi bi-calculator"></i></span><span class="module-content"><strong>Apuramento</strong><small>Resultado, IVA e Imposto Industrial num processo controlado.</small></span><i class="bi bi-arrow-up-right module-arrow"></i></a>
+                <a asp-action="Login" asp-controller="Home" class="module-row"><span class="module-number">05</span><span class="module-icon"><i class="bi bi-file-earmark-bar-graph"></i></span><span class="module-content"><strong>Demonstrações financeiras</strong><small>Balanço, fluxo de caixa e demonstração de resultados.</small></span><i class="bi bi-arrow-up-right module-arrow"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="principles-section" id="contacto">
+        <div class="public-container principles-inner">
+            <div><span class="section-label">Compromisso</span><h2>Uma plataforma que respeita o trabalho do contabilista.</h2></div>
+            <div class="principles-list">
+                <div><i class="bi bi-check2"></i><span><strong>Rigor</strong><small>Dados e movimentos tratados com regras claras.</small></span></div>
+                <div><i class="bi bi-check2"></i><span><strong>Responsabilidade</strong><small>Histórico e controlo para saber quem fez o quê.</small></span></div>
+                <div><i class="bi bi-check2"></i><span><strong>Simplicidade</strong><small>Menos passos desnecessários no trabalho diário.</small></span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="final-section">
+        <div class="public-container final-inner">
+            <div><span class="section-label">DYLANDE Contabil</span><h2>O seu trabalho merece uma ferramenta à altura.</h2></div>
+            <a class="public-button public-button-primary" asp-action="Login" asp-controller="Home">Aceder à plataforma <i class="bi bi-arrow-right"></i></a>
+        </div>
+    </section>
+</main>
+
+<footer class="public-footer">
+    <div class="public-container footer-inner">
+        <span>© 2026 DYLANDE Contabil</span>
+        <span>Gestão contabilística empresarial</span>
+    </div>
+</footer>
+
+<script src="~/js/institucional.js"></script>
+</body>
+</html>
